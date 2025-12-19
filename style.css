@@ -1,0 +1,26 @@
+
+body { font-family: Arial, Helvetica, sans-serif; margin:0; color:#222; }
+.topbar { display:flex; align-items:center; justify-content:space-between; padding:10px 20px; background:#f5f5f5; border-bottom:1px solid #ddd; height:100%; box-sizing:border-box; }
+.logo { height:70px; }
+.title-block { margin-left:10px; }
+.site-title { font-weight:700; }
+.site-sub { font-size:12px; color:#555; }
+.top-left { display:flex; align-items:center; }
+.topnav a { margin:0 10px; padding:8px 12px; background:#333; color:#fff; border-radius:4px; text-decoration:none; }
+.topnav a:hover { background:#555; }
+.leftbar { padding:12px; background:#eee; height:100%; box-sizing:border-box; }
+.sidebar-list { padding-left:10px; }
+.sidebar-list li { margin:10px 0; }
+.sidebar-list a { text-decoration:none; color:#111; }
+.content { padding:20px; box-sizing:border-box; }
+.catalogue { width:100%; border-collapse:collapse; }
+.catalogue th, .catalogue td { border:1px solid #aaa; padding:12px; }
+.cover { width:80px; }
+.center { text-align:center; }
+.btn { padding:8px 14px; border-radius:8px; border:1px solid #333; background:#fff; cursor:pointer; }
+.btn.primary { background:#b22222; color:#fff; border-color:#8b0000; }
+.btn:hover { box-shadow: 0 2px 0 rgba(0,0,0,0.2); }
+input[type=text], input[type=password], input[type=email], select, textarea { padding:6px; width:300px; max-width:100%; box-sizing:border-box; margin-top:4px; }
+label { font-weight:600; }
+table.carttable { border-collapse:collapse; width:80%; }
+table.carttable th, table.carttable td { border:1px solid #666; padding:8px; }

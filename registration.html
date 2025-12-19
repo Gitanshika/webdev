@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><script src="script.js"></script></head>
+<body class="content">
+  <h2>Registration Form</h2>
+  <form id="regForm" onsubmit="return doRegister(event)">
+    <label>Name:</label><br>
+    <input type="text" id="rname" name="name"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="rpass" name="password"><br><br>
+
+    <label>E-mail id:</label><br>
+    <input type="email" id="remail" name="email"><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="text" id="rphone" name="phone"><br><br>
+
+    <label>Sex:</label><br>
+    <label><input type="radio" name="sex" value="Male"> Male</label>
+    <label><input type="radio" name="sex" value="Female"> Female</label><br><br>
+
+    <label>Date of Birth:</label><br>
+    <select id="dob_day"></select>
+    <select id="dob_month"></select>
+    <select id="dob_year"></select><br><br>
+
+    <label>Languages known:</label><br>
+    <label><input type="checkbox" name="lang" value="English"> English</label>
+    <label><input type="checkbox" name="lang" value="Telugu"> Telugu</label>
+    <label><input type="checkbox" name="lang" value="Hindi"> Hindi</label>
+    <label><input type="checkbox" name="lang" value="Tamil"> Tamil</label><br><br>
+
+    <label>Address:</label><br>
+    <textarea id="raddress" rows="4" cols="50"></textarea><br><br>
+
+    <input type="submit" value="Register" class="btn primary">
+    <input type="reset" value="Reset" class="btn">
+  </form>
+
+  <script>
+    // populate DOB selects
+    (function(){
+      var day = document.getElementById('dob_day');
+      var month = document.getElementById('dob_month');
+      var year = document.getElementById('dob_year');
+      for(var d=1; d<=31; d++){ var o=document.createElement('option'); o.value=d; o.text=d; day.add(o); }
+      var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      for(var m=0;m<months.length;m++){ var o=document.createElement('option'); o.value=m+1; o.text=months[m]; month.add(o); }
+      var y=new Date().getFullYear();
+      for(var i=0;i<70;i++){ var o=document.createElement('option'); o.value=y-i; o.text=y-i; year.add(o); }
+    })();
+  </script>
+</body>
+</html>
